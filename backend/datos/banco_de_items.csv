@@ -1,0 +1,125 @@
+ID_Item,Dimension,Item (Pregunta para los estudiantes o usuarios),Tipo de Item,Fuente
+ANS01,Ansiedad,"En las últimas 2 semanas, ¿con qué frecuencia te has sentido nervioso/a, ansioso/a o con los nervios de punta?",Escala Likert 1-5,GAD-7
+ANS02,Ansiedad,"En las últimas 2 semanas, ¿con qué frecuencia no has podido detener o controlar tu preocupación?",Escala Likert 1-5,GAD-7
+ANS03,Ansiedad,"En las últimas 2 semanas, ¿con qué frecuencia te has preocupado demasiado por diferentes cosas?",Escala Likert 1-5,GAD-7
+ANS04,Ansiedad,"En las últimas 2 semanas, ¿con qué frecuencia has tenido dificultades para relajarte?",Escala Likert 1-5,GAD-7
+ANS05,Ansiedad,"En las últimas 2 semanas, ¿con qué frecuencia te has sentido tan inquieto/a que no has podido quedarte quieto/a?",Escala Likert 1-5,GAD-7
+ANS06,Ansiedad,"En las últimas 2 semanas, ¿con qué frecuencia te has sentido fácilmente molesto/a o irritable?",Escala Likert 1-5,GAD-7
+ANS07,Ansiedad,"En las últimas 2 semanas, ¿con qué frecuencia has tenido miedo, como si algo terrible fuera a pasar?",Escala Likert 1-5,GAD-7
+DEP01,Depresión,"En las últimas 2 semanas, ¿con qué frecuencia has sentido poco interés o placer en hacer las cosas?",Escala Likert 1-5,PHQ-9
+DEP02,Depresión,"En las últimas 2 semanas, ¿con qué frecuencia te has sentido decaído/a, deprimido/a o sin esperanzas?",Escala Likert 1-5,PHQ-9
+DEP03,Depresión,"En las últimas 2 semanas, ¿con qué frecuencia has tenido problemas para dormir, te has quedado dormido/a en exceso o te has despertado a mitad de la noche?",Escala Likert 1-5,PHQ-9
+DEP04,Depresión,"En las últimas 2 semanas, ¿con qué frecuencia te has sentido cansado/a o con poca energía?",Escala Likert 1-5,PHQ-9
+DEP05,Depresión,"En las últimas 2 semanas, ¿con qué frecuencia has tenido poco apetito o has comido en exceso?",Escala Likert 1-5,PHQ-9
+DEP06,Depresión,"En las últimas 2 semanas, ¿con qué frecuencia te has sentido mal contigo mismo/a, como si fueras un fracaso o hubieras decepcionado a tu familia?",Escala Likert 1-5,PHQ-9
+DEP07,Depresión,"En las últimas 2 semanas, ¿con qué frecuencia has tenido dificultades para concentrarte, por ejemplo, al leer, ver televisión o durante las clases?",Escala Likert 1-5,PHQ-9
+DEP08,Depresión,"En las últimas 2 semanas, ¿con qué frecuencia te has movido o hablado tan lentamente que otros lo han notado? O, por el contrario, ¿has estado mucho más inquieto/a o agitado/a de lo normal?",Escala Likert 1-5,PHQ-9
+DEP09,Depresión,"En las últimas 2 semanas, ¿con qué frecuencia has tenido pensamientos sobre que estarías mejor muerto/a o sobre lastimarte de alguna manera?",Escala Likert 1-5,PHQ-9
+DEP10,Depresión,"En las últimas 2 semanas, ¿con qué frecuencia piensas en problemas del pasado?",Escala Likert 1-5,PHQ-9
+EST01,Estrés Académico,"En el último semestre, ¿la sobrecarga de tareas y trabajos escolares te ha causado estrés?",Respuesta: Sí/No,Inventario SISCO
+EST02,Estrés Académico,"En el último semestre, ¿las evaluaciones de los profesores (exámenes, proyectos, etc.) te han causado estrés?",Respuesta: Sí/No,Inventario SISCO
+EST03,Estrés Académico,"En el último semestre, ¿el tipo de trabajos que te piden los profesores (investigaciones, exposiciones, etc.) te ha causado estrés?",Respuesta: Sí/No,Inventario SISCO
+EST04,Estrés Académico,"En el último semestre, ¿el tiempo limitado para hacer los trabajos te ha causado estrés?",Respuesta: Sí/No,Inventario SISCO
+EST05,Estrés Académico,"En el último semestre, ¿la dificultad para entender los temas de clase te ha causado estrés?",Respuesta: Sí/No,Inventario SISCO
+EST06,Estrés Académico,"En el último semestre, ¿tener que participar en clase (exponer, responder preguntas, etc.) te ha causado estrés?",Respuesta: Sí/No,Inventario SISCO
+EST07,Estrés Académico,"Cuando sientes estrés por tus estudios, ¿con qué frecuencia tienes trastornos del sueño (insomnio o pesadillas)?",Escala Likert 1-5,Inventario SISCO
+EST08,Estrés Académico,"Cuando sientes estrés por tus estudios, ¿con qué frecuencia experimentas cansancio o fatiga permanente?",Escala Likert 1-5,Inventario SISCO
+EST09,Estrés Académico,"Cuando sientes estrés por tus estudios, ¿con qué frecuencia tienes dolores de cabeza o migrañas?",Escala Likert 1-5,Inventario SISCO
+EST10,Estrés Académico,"Cuando sientes estrés por tus estudios, ¿con qué frecuencia tienes dificultades para concentrarte?",Escala Likert 1-5,Inventario SISCO
+EST11,Estrés Académico,"Cuando sientes estrés por tus estudios, ¿con qué frecuencia te sientes más irritable o agresivo/a de lo normal?",Escala Likert 1-5,Inventario SISCO
+EST12,Estrés Académico,"Cuando sientes estrés por tus estudios, ¿con qué frecuencia buscas aislarte de los demás?",Escala Likert 1-5,Inventario SISCO
+EST13,Estrés Académico,"Cuando sientes estrés por tus estudios, ¿con qué frecuencia tienes desgano para hacer tus tareas escolares?",Escala Likert 1-5,Inventario SISCO
+EST14,Estrés Académico,"Para manejar el estrés académico, ¿con qué frecuencia te concentras en buscar una solución al problema?",Escala Likert 1-5,Inventario SISCO
+EST15,Estrés Académico,"Para manejar el estrés académico, ¿con qué frecuencia buscas la ayuda de un profesional (psicólogo o tutor)?",Escala Likert 1-5,Inventario SISCO
+EST16,Estrés Académico,"Para manejar el estrés académico, ¿con qué frecuencia hablas del problema con amigos o familiares?",Escala Likert 1-5,Inventario SISCO
+EST17,Estrés Académico,"Para manejar el estrés académico, ¿con qué frecuencia haces ejercicio o practicas algún deporte?",Escala Likert 1-5,Inventario SISCO
+EST18,Estrés Académico,"Para manejar el estrés académico, ¿con qué frecuencia dedicas tiempo a tus pasatiempos o hobbies?",Escala Likert 1-5,Inventario SISCO
+EST19,Estrés Académico,"En las últimas 2 semanas, pensando en tu vida académica, ¿con qué frecuencia te has sentido molesto/a por alguna situación inesperada en tus estudios (ej. un examen sorpresa, un cambio de fecha, etc.)?",Escala Likert 1-5,PSS (Escala de Estrés Percibido)
+EST20,Estrés Académico,"En las últimas 2 semanas, pensando en tu vida académica, ¿con qué frecuencia has sentido que no podías controlar las cosas importantes de tu vida académica?",Escala Likert 1-5,PSS (Escala de Estrés Percibido)
+EST21,Estrés Académico,"En las últimas 2 semanas, pensando en tu vida académica, ¿con qué frecuencia te has sentido nervioso/a y estresado/a por tus responsabilidades escolares?",Escala Likert 1-5,PSS (Escala de Estrés Percibido)
+EST22,Estrés Académico,"En las últimas 2 semanas, pensando en tu vida académica, ¿con qué frecuencia has sentido confianza en tu capacidad para manejar tus problemas académicos?",Escala Likert 1-5,PSS (Escala de Estrés Percibido)
+EST23,Estrés Académico,"En las últimas 2 semanas, pensando en tu vida académica, ¿con qué frecuencia has sentido que las cosas en tus estudios iban como tú querías?",Escala Likert 1-5,PSS (Escala de Estrés Percibido)
+EST24,Estrés Académico,"En las últimas 2 semanas, pensando en tu vida académica, ¿con qué frecuencia has sentido que no podías manejar todas las tareas y trabajos que tenías que hacer?",Escala Likert 1-5,PSS (Escala de Estrés Percibido)
+EST25,Estrés Académico,"En las últimas 2 semanas, pensando en tu vida académica, ¿con qué frecuencia has podido controlar las pequeñas frustraciones o molestias en tus estudios?",Escala Likert 1-5,PSS (Escala de Estrés Percibido)
+EST26,Estrés Académico,"En las últimas 2 semanas, pensando en tu vida académica, ¿con qué frecuencia has sentido que tenías todo bajo control en lo académico?",Escala Likert 1-5,PSS (Escala de Estrés Percibido)
+EST27,Estrés Académico,"En las últimas 2 semanas, pensando en tu vida académica, ¿con qué frecuencia te has enojado por situaciones de la escuela que estaban fuera de tu control?",Escala Likert 1-5,PSS (Escala de Estrés Percibido)
+EST28,Estrés Académico,"En las últimas 2 semanas, pensando en tu vida académica, ¿con qué frecuencia has sentido que las dificultades académicas se acumulaban tanto que no podías superarlas?",Escala Likert 1-5,PSS (Escala de Estrés Percibido)
+EST29,Estrés Académico,"En las últimas 2 semanas, pensando en tu vida académica, ¿con qué frecuencia has estado dándole vueltas a todas las tareas y pendientes que tienes por hacer?",Escala Likert 1-5,PSS (Escala de Estrés Percibido)
+EST30,Estrés Académico,"En las últimas 2 semanas, pensando en tu vida académica, ¿con qué frecuencia has sido capaz de controlar la forma en que distribuyes tu tiempo para los estudios?",Escala Likert 1-5,PSS (Escala de Estrés Percibido)
+EST31,Estrés Académico,"En las últimas 2 semanas, pensando en tu vida académica, ¿con qué frecuencia has sentido que manejas de forma efectiva los cambios importantes (ej. inicio de semestre, nuevos proyectos, etc.)?",Escala Likert 1-5,PSS (Escala de Estrés Percibido)
+EST32,Estrés Académico,"En las últimas 2 semanas, pensando en tu vida académica, ¿con qué frecuencia has logrado resolver con éxito las pequeñas molestias y problemas del día a día en la escuela?",Escala Likert 1-5,PSS (Escala de Estrés Percibido)
+SOC01,Apoyo Social,"Por favor, indica qué tan de acuerdo estás con las siguientes afirmaciones: Siento que mi familia de verdad intenta ayudarme.",Escala Likert 1-5,MPSS (Escala Multidimensional de Apoyo Social Percibido)
+SOC02,Apoyo Social,"Por favor, indica qué tan de acuerdo estás con las siguientes afirmaciones: Recibo la ayuda y el apoyo emocional que necesito de mi familia.",Escala Likert 1-5,MPSS (Escala Multidimensional de Apoyo Social Percibido)
+SOC03,Apoyo Social,"Por favor, indica qué tan de acuerdo estás con las siguientes afirmaciones: Puedo hablar de mis problemas con mi familia.",Escala Likert 1-5,MPSS (Escala Multidimensional de Apoyo Social Percibido)
+SOC04,Apoyo Social,"Por favor, indica qué tan de acuerdo estás con las siguientes afirmaciones: Mi familia me apoya en mis decisiones.",Escala Likert 1-5,MPSS (Escala Multidimensional de Apoyo Social Percibido)
+SOC05,Apoyo Social,"Por favor, indica qué tan de acuerdo estás con las siguientes afirmaciones: Siento que mis amigos de verdad intentan ayudarme.",Escala Likert 1-5,MPSS (Escala Multidimensional de Apoyo Social Percibido)
+SOC06,Apoyo Social,"Por favor, indica qué tan de acuerdo estás con las siguientes afirmaciones: Puedo contar con mis amigos cuando las cosas van mal.",Escala Likert 1-5,MPSS (Escala Multidimensional de Apoyo Social Percibido)
+SOC07,Apoyo Social,"Por favor, indica qué tan de acuerdo estás con las siguientes afirmaciones: Tengo amigos con quienes puedo compartir mis alegrías y tristezas.",Escala Likert 1-5,MPSS (Escala Multidimensional de Apoyo Social Percibido)
+SOC08,Apoyo Social,"Por favor, indica qué tan de acuerdo estás con las siguientes afirmaciones: Puedo hablar de mis problemas con mis amigos.",Escala Likert 1-5,MPSS (Escala Multidimensional de Apoyo Social Percibido)
+SOC09,Apoyo Social,"Por favor, indica qué tan de acuerdo estás con las siguientes afirmaciones: Hay una persona especial en mi vida que está ahí cuando la necesito.",Escala Likert 1-5,MPSS (Escala Multidimensional de Apoyo Social Percibido)
+SOC10,Apoyo Social,"Por favor, indica qué tan de acuerdo estás con las siguientes afirmaciones: Hay una persona especial con la que puedo compartir mis alegrías y tristezas.",Escala Likert 1-5,MPSS (Escala Multidimensional de Apoyo Social Percibido)
+SOC11,Apoyo Social,"Por favor, indica qué tan de acuerdo estás con las siguientes afirmaciones: Recibo la ayuda y el apoyo emocional que necesito de esa persona especial.",Escala Likert 1-5,MPSS (Escala Multidimensional de Apoyo Social Percibido)
+SOC12,Apoyo Social,"Por favor, indica qué tan de acuerdo estás con las siguientes afirmaciones: Puedo hablar de mis problemas con esa persona especial.",Escala Likert 1-5,MPSS (Escala Multidimensional de Apoyo Social Percibido)
+AUT01,Autoestima,"Por favor, indica qué tan de acuerdo estás con las siguientes afirmaciones sobre ti mismo/a: Estoy satisfecho/a conmigo mismo/a. ",Escala Likert 1-5,Escala de Autoestima de Rosenberg
+AUT02,Autoestima,"Por favor, indica qué tan de acuerdo estás con las siguientes afirmaciones sobre ti mismo/a: A veces pienso que no soy bueno/a para nada.",Escala Likert 1-5,Escala de Autoestima de Rosenberg
+AUT03,Autoestima,"Por favor, indica qué tan de acuerdo estás con las siguientes afirmaciones sobre ti mismo/a: Creo que tengo varias buenas cualidades.",Escala Likert 1-5,Escala de Autoestima de Rosenberg
+AUT04,Autoestima,"Por favor, indica qué tan de acuerdo estás con las siguientes afirmaciones sobre ti mismo/a: Soy capaz de hacer las cosas tan bien como la mayoría de la gente.",Escala Likert 1-5,Escala de Autoestima de Rosenberg
+AUT05,Autoestima,"Por favor, indica qué tan de acuerdo estás con las siguientes afirmaciones sobre ti mismo/a: Siento que no tengo muchos motivos para sentirme orgulloso/a.",Escala Likert 1-5,Escala de Autoestima de Rosenberg
+AUT06,Autoestima,"Por favor, indica qué tan de acuerdo estás con las siguientes afirmaciones sobre ti mismo/a: A veces me siento realmente inútil.",Escala Likert 1-5,Escala de Autoestima de Rosenberg
+AUT07,Autoestima,"Por favor, indica qué tan de acuerdo estás con las siguientes afirmaciones sobre ti mismo/a: Siento que soy una persona valiosa, al menos tanto como los demás.",Escala Likert 1-5,Escala de Autoestima de Rosenberg
+AUT08,Autoestima,"Por favor, indica qué tan de acuerdo estás con las siguientes afirmaciones sobre ti mismo/a: Me gustaría poder respetarme más a mí mismo/a.",Escala Likert 1-5,Escala de Autoestima de Rosenberg
+AUT09,Autoestima,"Por favor, indica qué tan de acuerdo estás con las siguientes afirmaciones sobre ti mismo/a: En general, tiendo a pensar que soy un/a fracasado/a.",Escala Likert 1-5,Escala de Autoestima de Rosenberg
+AUT10,Autoestima,"Por favor, indica qué tan de acuerdo estás con las siguientes afirmaciones sobre ti mismo/a: Tengo una actitud positiva hacia mí mismo/a.",Escala Likert 1-5,Escala de Autoestima de Rosenberg
+AUT11,Autoestima,"Por favor, indica qué tan de acuerdo estás con las siguientes afirmaciones sobre ti mismo/a: Me siento seguro/a de mis capacidades para tener éxito en mis estudios.",Escala Likert 1-5,Escala de Autoestima de Rosenberg
+AUT12,Autoestima,"Por favor, indica qué tan de acuerdo estás con las siguientes afirmaciones sobre ti mismo/a: A menudo dudo de mi inteligencia en comparación con la de mis compañeros.",Escala Likert 1-5,Escala de Autoestima de Rosenberg
+AUT13,Autoestima,"Por favor, indica qué tan de acuerdo estás con las siguientes afirmaciones sobre ti mismo/a: Generalmente, me siento cómodo/a y aceptado/a en mis grupos de amigos en la escuela.",Escala Likert 1-5,Escala de Autoestima de Rosenberg
+AUT14,Autoestima,"Por favor, indica qué tan de acuerdo estás con las siguientes afirmaciones sobre ti mismo/a: Me preocupa mucho lo que los demás piensan de mí en el entorno académico.",Escala Likert 1-5,Escala de Autoestima de Rosenberg
+AUT15,Autoestima,"Por favor, indica qué tan de acuerdo estás con las siguientes afirmaciones sobre ti mismo/a: Siento que mis opiniones y aportaciones en los trabajos en equipo son valiosas.",Escala Likert 1-5,Escala de Autoestima de Rosenberg
+PRO01,Procastinación Académica,"Pensando en tus hábitos de estudio, ¿con qué frecuencia planificas con antelación cómo vas a distribuir tu tiempo para estudiar y hacer trabajos?",Escala Likert 1-5,Escala de Procastinación Académica EPA
+PRO02,Procastinación Académica,"Pensando en tus hábitos de estudio, ¿con qué frecuencia te resulta fácil ponerte a estudiar o empezar una tarea sin distracciones?",Escala Likert 1-5,Escala de Procastinación Académica EPA
+PRO03,Procastinación Académica,"Pensando en tus hábitos de estudio, ¿con qué frecuencia cumples con los horarios de estudio que te propones?",Escala Likert 1-5,Escala de Procastinación Académica EPA
+PRO04,Procastinación Académica,"Pensando en tus hábitos de estudio, ¿con qué frecuencia sientes que pierdes mucho tiempo en otras cosas antes de empezar a estudiar?",Escala Likert 1-5,Escala de Procastinación Académica EPA
+PRO05,Procastinación Académica,"Pensando en tus hábitos de estudio, ¿con qué frecuencia te distraes fácilmente con el celular o redes sociales cuando intentas hacer tus tareas?",Escala Likert 1-5,Escala de Procastinación Académica EPA
+PRO06,Procastinación Académica,"Pensando en tus hábitos de estudio, ¿con qué frecuencia dejas para el último momento la entrega de los trabajos importantes?",Escala Likert 1-5,Escala de Procastinación Académica EPA
+PRO07,Procastinación Académica,"Pensando en tus hábitos de estudio, ¿con qué frecuencia aunque tengas mucho tiempo, estudias para un examen justo antes de la fecha límite?",Escala Likert 1-5,Escala de Procastinación Académica EPA
+PRO08,Procastinación Académica,"Pensando en tus hábitos de estudio, ¿con qué frecuencia retrasas el comienzo de una tarea porque te parece aburrida o difícil?",Escala Likert 1-5,Escala de Procastinación Académica EPA
+PRO09,Procastinación Académica,"Pensando en tus hábitos de estudio, ¿con qué frecuencia esperas a ""sentirte inspirado/a"" o con ganas para empezar a hacer un trabajo?",Escala Likert 1-5,Escala de Procastinación Académica EPA
+PRO10,Procastinación Académica,"Pensando en tus hábitos de estudio, ¿con qué frecuencia dices ""lo hago más tarde"" para las tareas que podrías empezar en el momento?",Escala Likert 1-5,Escala de Procastinación Académica EPA
+PRO11,Procastinación Académica,"Pensando en tus hábitos de estudio, ¿con qué frecuencia evitas empezar una tarea por miedo a que no te salga perfecta?",Escala Likert 1-5,Escala de Procastinación Académica EPA
+PRO12,Procastinación Académica,"Pensando en tus hábitos de estudio, ¿con qué frecuencia la ansiedad por la cantidad de trabajo que tienes te paraliza y provoca que lo dejes para después?",Escala Likert 1-5,Escala de Procastinación Académica EPA
+PRO13,Procastinación Académica,"Pensando en tus hábitos de estudio, ¿con qué frecuencia sientes que el dejar las cosas para el final te genera un alto nivel de estrés y culpa?",Escala Likert 1-5,Escala de Procastinación Académica EPA
+PRO14,Procastinación Académica,"Pensando en tus hábitos de estudio, ¿con qué frecuencia sientes que la calidad de tus trabajos es peor porque los haces a última hora?",Escala Likert 1-5,Escala de Procastinación Académica EPA
+PRO15,Procastinación Académica,"Pensando en tus hábitos de estudio, ¿con qué frecuencia la procrastinación te ha causado problemas, como obtener malas calificaciones o tener conflictos con tus profesores?",Escala Likert 1-5,Escala de Procastinación Académica EPA
+SOL01,Soledad,"Pensando en cómo te has sentido, ¿con qué frecuencia sientes que estás en sintonía o conectado/a con las personas a tu alrededor?",Escala Likert 1-5,Escala de Soledad UCLA
+SOL02,Soledad,"Pensando en cómo te has sentido, ¿con qué frecuencia sientes que te faltan compañeros o amigos?",Escala Likert 1-5,Escala de Soledad UCLA
+SOL03,Soledad,"Pensando en cómo te has sentido, ¿con qué frecuencia sientes que no hay nadie a quien realmente puedas acudir?",Escala Likert 1-5,Escala de Soledad UCLA
+SOL04,Soledad,"Pensando en cómo te has sentido, ¿con qué frecuencia te sientes solo/a?",Escala Likert 1-5,Escala de Soledad UCLA
+SOL05,Soledad,"Pensando en cómo te has sentido, ¿con qué frecuencia sientes que eres parte de un grupo de amigos?",Escala Likert 1-5,Escala de Soledad UCLA
+SOL06,Soledad,"Pensando en cómo te has sentido, ¿con qué frecuencia sientes que tienes mucho en común con las personas que te rodean?",Escala Likert 1-5,Escala de Soledad UCLA
+SOL07,Soledad,"Pensando en cómo te has sentido, ¿con qué frecuencia sientes que ya no eres cercano/a a nadie?",Escala Likert 1-5,Escala de Soledad UCLA
+SOL08,Soledad,"Pensando en cómo te has sentido, ¿con qué frecuencia sientes que tus intereses e ideas no son compartidos por quienes te rodean?",Escala Likert 1-5,Escala de Soledad UCLA
+SOL09,Soledad,"Pensando en cómo te has sentido, ¿con qué frecuencia te sientes extrovertido/a y sociable?",Escala Likert 1-5,Escala de Soledad UCLA
+SOL10,Soledad,"Pensando en cómo te has sentido, ¿con qué frecuencia te sientes cercano/a a la gente?",Escala Likert 1-5,Escala de Soledad UCLA
+SOL11,Soledad,"Pensando en cómo te has sentido, ¿con qué frecuencia te sientes excluido/a o dejado/a de lado por los demás?",Escala Likert 1-5,Escala de Soledad UCLA
+SOL12,Soledad,"Pensando en cómo te has sentido, ¿con qué frecuencia sientes que tus relaciones con los demás no son profundas?",Escala Likert 1-5,Escala de Soledad UCLA
+SOL13,Soledad,"Pensando en cómo te has sentido, ¿con qué frecuencia sientes que nadie te conoce realmente bien?",Escala Likert 1-5,Escala de Soledad UCLA
+SOL14,Soledad,"Pensando en cómo te has sentido, ¿con qué frecuencia te sientes aislado/a de los demás?",Escala Likert 1-5,Escala de Soledad UCLA
+SOL15,Soledad,"Pensando en cómo te has sentido, ¿con qué frecuencia sientes que puedes encontrar compañía cuando la necesitas?",Escala Likert 1-5,Escala de Soledad UCLA
+SOL16,Soledad,"Pensando en cómo te has sentido, ¿con qué frecuencia sientes que hay personas que realmente te entienden?",Escala Likert 1-5,Escala de Soledad UCLA
+SOL17,Soledad,"Pensando en cómo te has sentido, ¿con qué frecuencia te sientes tímido/a o cohibido/a?",Escala Likert 1-5,Escala de Soledad UCLA
+SOL18,Soledad,"Pensando en cómo te has felt, ¿con qué frecuencia sientes que la gente está a tu alrededor, pero no contigo?",Escala Likert 1-5,Escala de Soledad UCLA
+SOL19,Soledad,"Pensando en cómo te has sentido, ¿con qué frecuencia sientes que hay personas con las que puedes hablar?",Escala Likert 1-5,Escala de Soledad UCLA
+SOL20,Soledad,"Pensando en cómo te has sentido, ¿con qué frecuencia sientes que hay personas a las que puedes acudir en busca de apoyo?",Escala Likert 1-5,Escala de Soledad UCLA
+SOL21,Soledad,"Pensando en cómo te has sentido, ¿con qué frecuencia sientes que es difícil hacer nuevos amigos/as en tu escuela/universidad?",Escala Likert 1-5,Escala de Soledad UCLA
+SOL22,Soledad,"Pensando en cómo te has sentido, ¿con qué frecuencia, aunque estás rodeado/a de gente en clase, a menudo te sientes solo/a?",Escala Likert 1-5,Escala de Soledad UCLA
+SOL23,Soledad,"Pensando en cómo te has sentido, ¿con qué frecuencia sientes que no encajas en los grupos sociales de tu entorno académico?",Escala Likert 1-5,Escala de Soledad UCLA
+BIE01,Bienestar General,"En las últimas 2 semanas, ¿con qué frecuencia te has sentido alegre y de buen humor?",Escala Likert 1-5,Índice de Bienestar General de la OMS (WHO-5)
+BIE02,Bienestar General,"En las últimas 2 semanas, ¿con qué frecuencia te has sentido tranquilo/a y relajado/a?",Escala Likert 1-5,Índice de Bienestar General de la OMS (WHO-5)
+BIE03,Bienestar General,"En las últimas 2 semanas, ¿con qué frecuencia te has sentido activo/a y con energía?",Escala Likert 1-5,Índice de Bienestar General de la OMS (WHO-5)
+BIE04,Bienestar General,"En las últimas 2 semanas, ¿con qué frecuencia al despertar te has sentido fresco/a y descansado/a?",Escala Likert 1-5,Índice de Bienestar General de la OMS (WHO-5)
+BIE05,Bienestar General,"En las últimas 2 semanas, ¿con qué frecuencia tu vida diaria ha estado llena de cosas que te interesan?",Escala Likert 1-5,Índice de Bienestar General de la OMS (WHO-5)
+BIE06,Bienestar General,"En las últimas 2 semanas, ¿con qué frecuencia has sentido optimismo sobre tu futuro académico?",Escala Likert 1-5,Índice de Bienestar General de la OMS (WHO-5)
+BIE07,Bienestar General,"En las últimas 2 semanas, ¿con qué frecuencia has sentido que lo que estudias tiene un propósito y es importante para ti?",Escala Likert 1-5,Índice de Bienestar General de la OMS (WHO-5)
+BIE08,Bienestar General,"En las últimas 2 semanas, ¿con qué frecuencia has sentido que estás aprendiendo y creciendo como persona a través de tus estudios?",Escala Likert 1-5,Índice de Bienestar General de la OMS (WHO-5)
+BIE09,Bienestar General,"En las últimas 2 semanas, ¿con qué frecuencia has logrado un buen equilibrio entre tus responsabilidades académicas y tu vida personal?",Escala Likert 1-5,Índice de Bienestar General de la OMS (WHO-5)
+BIE10,Bienestar General,"En las últimas 2 semanas, ¿con qué frecuencia te has sentido capaz de recuperarte rápidamente de los contratiempos o dificultades académicas?",Escala Likert 1-5,Índice de Bienestar General de la OMS (WHO-5)

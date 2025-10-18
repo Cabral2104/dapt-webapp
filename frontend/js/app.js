@@ -22,7 +22,6 @@ document.addEventListener('DOMContentLoaded', () => {
         appContainer.innerHTML = '';
         appContainer.classList.remove('fade-in');
         
-        // Forzar un reflow para reiniciar la animación
         void appContainer.offsetWidth; 
         appContainer.classList.add('fade-in');
 
@@ -71,18 +70,24 @@ document.addEventListener('DOMContentLoaded', () => {
                 });
                 break;
             case 'result':
+                // --- INICIO DE CAMBIOS PARA RESPONSIVIDAD FINAL ---
                 appContainer.innerHTML = `
-                    <div class="text-center max-w-lg mx-auto">
-                        <h2 class="text-3xl font-extrabold text-slate-900">Resultado de tu Cuestionario</h2>
-                        <div class="bg-white rounded-3xl shadow-lg p-8 mt-6">
+                    <div class="text-center w-full max-w-lg mx-auto">
+                        <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900">Resultado de tu Cuestionario</h2>
+                        
+                        <div class="bg-white rounded-3xl shadow-lg p-6 sm:p-8 mt-6">
                             <p class="text-sm font-semibold text-indigo-600">Perfil Dominante Identificado</p>
-                            <h3 class="mt-2 text-4xl font-extrabold text-indigo-600">${state.result.profile}</h3>
+                            
+                            
+                            <h3 class="mt-2 text-2xl sm:text-4xl font-extrabold text-indigo-600 break-words">${state.result.profile}</h3>
+                            
                             <p class="mt-6 text-slate-600">${profileDescriptions[state.result.profile] || "Hemos analizado tus respuestas para darte una retroalimentación."}</p>
                             <div class="mt-4 text-xs text-slate-400">(Confianza del modelo: ${state.result.confidence}%)</div>
                         </div>
                         <p class="mt-6 text-sm text-slate-500">Recuerda, esto no es un diagnóstico, sino una herramienta de autoconocimiento. Si te sientes abrumado/a, considera hablar con un profesional.</p>
                         <button id="restart-btn" class="mt-6 font-semibold text-indigo-600 hover:text-indigo-800 transition-colors duration-200">Realizar de Nuevo</button>
                     </div>`;
+                // --- FIN DE CAMBIOS ---
                 document.getElementById('restart-btn').addEventListener('click', handleRestart);
                 break;
         }
@@ -139,7 +144,7 @@ document.addEventListener('DOMContentLoaded', () => {
             render();
         } catch (err) {
             alert(`Error: ${err.message}`);
-            state.gameState = 'questioning'; // Go back to the previous state
+            state.gameState = 'questioning';
             render();
         }
     };
@@ -155,7 +160,5 @@ document.addEventListener('DOMContentLoaded', () => {
         render();
     };
 
-    // Iniciar la aplicación por primera vez
     render();
 });
-
